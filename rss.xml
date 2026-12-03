@@ -4,441 +4,458 @@
         <title>新浪新闻</title>
         <link>https://tk14.github.io/sina-news/</link>
         <description>新浪全球实时财经新闻直播</description>
-        <lastBuildDate>Wed, 02 Dec 2026 20:06:24 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 23:47:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>sina news feed generator</generator>
         <language>zh-CN</language>
         <atom:link href="https://tk14.github.io/sina-news/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[远程医疗平台LifeStance Health披露数据泄露事件，股价跌近10%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9178881.d.html</link>
-            <guid>5254486</guid>
-            <pubDate>Wed, 02 Dec 2026 20:05:47 GMT</pubDate>
+            <title><![CDATA[【MiniMax发布旗舰模型M4：对标顶尖模型，总参数2.74万亿】12月3日晚，MiniMax宣布正式发布新一代旗舰模型M4，这是一个有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型，对标行业顶尖旗舰模型。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1964830.d.html</link>
+            <guid>5258007</guid>
+            <pubDate>Thu, 03 Dec 2026 23:45:54 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Character.AI：迪士尼全球服务公司中标，以2000万美元收购Character.AI部分资产。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9177660.d.html</link>
-            <guid>5254485</guid>
-            <pubDate>Wed, 02 Dec 2026 20:02:20 GMT</pubDate>
+            <title><![CDATA[【特朗普政府AI工作组为前沿实验室设定安全审计截止日期】据美媒 Semafor 报道，特朗普政府的人工智能工作组已为主要前沿 AI 实验室设定了首批正式截止日期，要求其聘请外部安全审计员并建立内部安全控制机制，为白宫于今年 9 月发起的自愿性《AI 协议》制定了具体的时间表。据悉，该决定是在周四的一次会议上达成的。会议由工作组主席、美国国家情报总监杰伊·克莱顿（Jay Clayton）及四位副主席主持，OpenAI、Anthropic、谷歌（Google）、Meta、英伟达和 SpaceX 六家签约公司的代表出席。根据会议达成的具体时间表：• 2026年12月31日前： 签约 AI 实验室必须组建专门的内部安全团队，并聘请独立的外部安全审计员。• 2027年1月31日前： 各公司必须成立独立的合规审查委员会，并最终确定内部安全控制的标准。报道同时指出，官员们尚未完全界定新内部控制机制所需监控的“关键领域”范围。此外，由于最初的白宫协议属于自愿性质，目前这些新截止日期仍缺乏正式的处罚措施或违规后果。为简化沟通流程，该工作组正通过行业组织“前沿模型论坛”（Frontier Model Forum）与各公司进行统一协调。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9787699.d.html</link>
+            <guid>5258005</guid>
+            <pubDate>Thu, 03 Dec 2026 23:44:44 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【叙利亚驻土耳其大使馆关闭14年后重新开放】叙利亚驻土耳其大使馆在关闭14年后，于2日重新开放。叙过渡政府外交部长希巴尼参加了当天的使馆开放仪式，并在社交媒体平台上发文称，此次重新开放使馆是“迈向和平进程中的一个重要里程碑”。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9177256.d.html</link>
-            <guid>5254484</guid>
-            <pubDate>Wed, 02 Dec 2026 20:01:13 GMT</pubDate>
+            <title><![CDATA[市场消息：特朗普人工智能工作组设定安全审计最后期限。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1963549.d.html</link>
+            <guid>5258004</guid>
+            <pubDate>Thu, 03 Dec 2026 23:43:18 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗革命卫队发言人：若美方声称霍尔木兹海峡通航正常，请派遣数名国际记者前往核实。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyq6599039.d.html</link>
-            <guid>5254483</guid>
-            <pubDate>Wed, 02 Dec 2026 19:57:43 GMT</pubDate>
+            <title><![CDATA[【全球投资者加速撤离台积电 兴趣已降至20年来的最低点】受美国芯片政策及全球人工智能（AI）投资热潮降温的双重影响，全球投资者对台积电的兴趣已降至20年来的最低点，作为亚洲最大市值股票之一的吸引力正逐渐减弱。台积电的外资持股比例已降至约68%，创下自2005年以来的最低水平。另一个衡量海外需求的指标也在走弱：其美国存托凭证（ADR）相对台湾本地股票的溢价，已从年初的20%以上收窄至本月的约9%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9786102.d.html</link>
+            <guid>5258002</guid>
+            <pubDate>Thu, 03 Dec 2026 23:40:47 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[伊朗外长：伊朗准备积极推动多边合作，促进经济合作组织成员国之间的经贸往来。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9175931.d.html</link>
-            <guid>5254482</guid>
-            <pubDate>Wed, 02 Dec 2026 19:57:16 GMT</pubDate>
+            <title><![CDATA[【苏丹西南部遭无人机袭击致8名平民死亡 】据联合国官员、国际关怀组织和苏丹民间机构3日消息，苏丹西南部南达尔富尔州首府尼亚拉当天两次遭无人机袭击，造成8名平民死亡，国际关怀组织办事处受损。苏丹民间机构“达尔富尔受害者援助组织”3日发表声明称，尼亚拉市沙姆纳西姆社区一处民宅当天遭无人机袭击，造成8名平民死亡。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9785797.d.html</link>
+            <guid>5258001</guid>
+            <pubDate>Thu, 03 Dec 2026 23:40:06 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[黄仁勋参加华盛顿GTC大会AI智能体安全小组讨论。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyq6598571.d.html</link>
-            <guid>5254481</guid>
-            <pubDate>Wed, 02 Dec 2026 19:55:45 GMT</pubDate>
+            <title><![CDATA[【特斯拉与英特尔据报洽谈AI芯片制造合作，Terafab还曾接触台积电和ASML】12月4日，据报道，特斯拉近期与英特尔就利用其晶圆代工业务生产特斯拉AI芯片进行接洽。特斯拉Terafab团队已开始获取英特尔最新一代14A制程技术资料，英特尔员工还协助评估Terafab的设备选型，并共同探索重新设计芯片制造流程的方案。不过，由于Terafab厂房尚未准备就绪，一项关键制造设备的交付已被推迟。此外，Terafab团队曾与台积电讨论授权其制造工艺的合作，但达成协议的可能性较低。今年夏季，团队还与ASML会面，提出2027年至2030年可能需要采购约100台芯片制造设备的设想，单台设备价格最高可达4亿美元。据悉，ASML尚未将Terafab的潜在需求纳入未来设备产量预测，部分内部人士认为马斯克的相关计划过于激进。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1959751.d.html</link>
+            <guid>5257999</guid>
+            <pubDate>Thu, 03 Dec 2026 23:36:08 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[声明显示：智利监管机构要求英美资源集团旗下矿场采取“紧急措施”。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyq6595644.d.html</link>
-            <guid>5254479</guid>
-            <pubDate>Wed, 02 Dec 2026 19:43:12 GMT</pubDate>
+            <title><![CDATA[【土耳其将继续就F-35战机项目与美国磋商】土耳其国防部发言人3日表示，土耳其将继续与美国就解决F-35战斗机项目问题进行磋商。土耳其国防部发言人泽基·阿克蒂尔克在当天举行的例行记者会上说，土美双方将继续就克服国防工业领域限制、解除制裁、F-35战机项目和F-16战机采购等问题进行接触。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1957444.d.html</link>
+            <guid>5257998</guid>
+            <pubDate>Thu, 03 Dec 2026 23:32:30 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[市场资讯：黄仁勋暂无计划随同特朗普前往亚利桑那州。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9171065.d.html</link>
-            <guid>5254478</guid>
-            <pubDate>Wed, 02 Dec 2026 19:42:09 GMT</pubDate>
+            <title><![CDATA[【我国高温超导取得重要突破 机构高频调研4只超导概念股】高温超导已然进入发展加速期，未来应用场景有望多点开花。据悉，由中国科学院院士薛其坤、南方科技大学副教授陈卓昱共同领衔的联合研究团队，在结构最简洁的无限层铜基氧化物材料中实现了电子掺杂与空穴掺杂的超导电性，绘制出双向掺杂的超导相图，并直接观测到铜氧面的关键电子结构。相关研究成果于12月1日发表在国际期刊《自然》上。A股市场有近30家上市公司布局超导产业。证券时报·数据宝统计，2026年前三季度营收同比增长20%以上的超导概念股有14只，其中东方钽业、鸿富诚、永鼎股份、国林科技、宝胜股份营收增速靠前。机构调研数据显示，今年以来超导概念股均至少获得1次机构调研。其中冰轮环境、东方钽业、博威合金、国盾量子均获10次以上机构调研。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9971780.d.html</link>
+            <guid>5257997</guid>
+            <pubDate>Thu, 03 Dec 2026 23:32:23 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[巴克莱将携程集团目标价从每股60.00美元下调至50.00美元，维持“增持”评级。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyx0668056.d.html</link>
-            <guid>5254476</guid>
-            <pubDate>Wed, 02 Dec 2026 19:36:17 GMT</pubDate>
+            <title><![CDATA[【全球加快抗量子密码研究和应用 22只概念股获机构一致看好】全球正加快抗量子密码研究和应用。美国已要求国家安全系统新采购设备自2027年起支持后量子密码算法；欧盟规划2030年底前完成高风险应用迁移；中国也已启动新一代商用密码算法（NGCC）全球征集。整体来看，A股量子科技概念股合计有110多只，其中三未信安、国盾量子等个股11月以来股价涨超50%，数字认证、艾融软件、国芯科技、格尔软件等个股涨超30%。成长性方面，有22只概念股机构一致预测2027年、2028年净利增速超30%。其中，三未信安、腾景科技、并行科技、国盾量子等个股未来两年净利增速均超50%。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8733612.d.html</link>
+            <guid>5257996</guid>
+            <pubDate>Thu, 03 Dec 2026 23:32:03 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国总统特朗普：1.5万亿美元的军事预算请求不可削减。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2391160.d.html</link>
-            <guid>5254475</guid>
-            <pubDate>Wed, 02 Dec 2026 19:35:20 GMT</pubDate>
+            <title><![CDATA[特斯拉董事长罗宾·德诺姆（Robyn Denholm）在公司年度股东大会会议开场时证实，正是由她领导评估SpaceX潜在合并事宜的特别委员会。尽管她表示该小组的审议工作正在取得进展，但她迅速打消了外界对实质性进展的任何期望。“我们今天不会讨论这个话题。”谈及合并工作时她说道，这番话在位于奥斯汀的特斯拉电动汽车工厂现场并未引起太大反响。德诺姆说：“我本以为自己会被喝倒彩，不过没关系。”]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8733579.d.html</link>
+            <guid>5257995</guid>
+            <pubDate>Thu, 03 Dec 2026 23:31:59 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[哥伦比亚财政法案上调酒精、电子烟及烟草税。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2389590.d.html</link>
-            <guid>5254471</guid>
-            <pubDate>Wed, 02 Dec 2026 19:30:35 GMT</pubDate>
+            <title><![CDATA[【马斯克大谈特斯拉机器人未来，对SpaceX合并事宜避而不谈】埃隆·马斯克在特斯拉公司年度股东大会上发表了一个多小时的讲话，旨在推销其宏大愿景：将这家电动汽车制造商打造成现实世界机器人与人工智能领域的巨头。然而，他却避而不谈许多投资者心中那只“房间里的大象”——即特斯拉与他的火箭及人工智能公司SpaceX潜在合并一事。这位首席执行官转而重申，特斯拉正在扩大Optimus人形机器人和Cybercab无人驾驶汽车的生产规模。他表示，这些业务线将有助于开启一个“惊人富足”的新时代。为了进一步推进这一使命，特斯拉今年已决定停产三款电动汽车车型，将更多资源投入到自动驾驶领域，并推出了没有方向盘的Cybercab汽车。马斯克周四表示：“展望未来，我们必须把重点放在最重要的事情上，那就是自动驾驶交通和机器人技术。”]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9781357.d.html</link>
+            <guid>5257993</guid>
+            <pubDate>Thu, 03 Dec 2026 23:30:31 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[通用动力公司宣布派发每股1.59美元的季度股息，将于2027年2月5日支付。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyq6590892.d.html</link>
-            <guid>5254470</guid>
-            <pubDate>Wed, 02 Dec 2026 19:30:24 GMT</pubDate>
+            <title><![CDATA[【亏损不免罚，双罚成常态 年内证券从业者违规炒股监管函达30份】今年以来，监管部门对证券从业人员违规炒股持续保持高压态势。据记者统计，截至12月3日，年内关于证券从业人员违规买卖股票的监管函已累计达30份。其中，行政处罚决定书11份，警示函17份，监管谈话、责令改正各1份。总体来看，年内关于违规炒股的监管函呈现以下特征：一是“不问盈亏，违规即罚”成为今年监管的鲜明导向。违规定性只看行为、不问盈亏，即便巨额亏损仍难逃罚单。二是违规行为追责时间跨度长。三是叠加处罚、多案并罚频现。当事人同时触及内幕交易、违规买卖股票多项违法情形的，监管部门予以合并追责。四是“机构+个人”双罚渐成常态，多家券商因内控缺位、风控失守同步收到警示函。（上海证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1954690.d.html</link>
+            <guid>5257991</guid>
+            <pubDate>Thu, 03 Dec 2026 23:28:22 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[哥伦比亚财政改革法案拟提高劳动者向医保体系的缴费比例。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2389020.d.html</link>
-            <guid>5254469</guid>
-            <pubDate>Wed, 02 Dec 2026 19:28:47 GMT</pubDate>
+            <title><![CDATA[美国参议员斯科特：我们应该先听听（美国商务部长）卢特尼克怎么说，然后再做评判。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8731121.d.html</link>
+            <guid>5257990</guid>
+            <pubDate>Thu, 03 Dec 2026 23:28:11 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[哥伦比亚政府向国会提交财政改革法案。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2388434.d.html</link>
-            <guid>5254468</guid>
-            <pubDate>Wed, 02 Dec 2026 19:26:52 GMT</pubDate>
+            <title><![CDATA[【韩国新世界集团投资贝索斯旗下AI初创公司Prometheus】据韩国《每日经济》援引未具名业界消息人士报道，韩国新世界集团（Shinsegae Group）通过其美国风险投资部门太平洋联盟创投（Pacific Alliance Ventures, PAV），投资了由亚马逊创始人杰夫·贝索斯联合创办的AI初创公司Prometheus。作为新世界集团旗下易买得（E-Mart）的关联公司，太平洋联盟创投于今年6月利用自有资金及管理资金对Prometheus进行了投资，但具体投资金额和持股比例均未披露。此外，太平洋联盟创投此前还投资了AI初创公司Thinking Machines Lab、AI芯片制造商Groq、云运营公司Cast AI以及Reflection AI。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8730398.d.html</link>
+            <guid>5257989</guid>
+            <pubDate>Thu, 03 Dec 2026 23:26:45 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[哥伦比亚财政改革法案提议取消财富税。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9164900.d.html</link>
-            <guid>5254467</guid>
-            <pubDate>Wed, 02 Dec 2026 19:26:45 GMT</pubDate>
+            <title><![CDATA[【一级市场回归理性 资本转向挖掘“非共识红利”】12月2日至3日，第二十六届中国股权投资年度大会在北京举行。在AI与机器人投资狂飙、市场情绪剧烈起伏一年之后，“理性”成为会场内外的高频词汇。与会投资人形成一个共识：一级市场正在告别“怕错过”的集体焦虑，褪去追风口、抢份额的冲动。当资金高度集中于少数明星项目、投资逻辑趋于同质，真正的超额收益正转向那些需要独立判断与深度产业理解才能捕捉的“非共识红利”。（上海证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8730109.d.html</link>
+            <guid>5257988</guid>
+            <pubDate>Thu, 03 Dec 2026 23:26:13 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[巴基斯坦联合银行：将继续支持其阿联酋分行的运营。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9164533.d.html</link>
-            <guid>5254466</guid>
-            <pubDate>Wed, 02 Dec 2026 19:25:42 GMT</pubDate>
+            <title><![CDATA[【建筑央企抢滩“六张网”：水网、电网、算力网订单增长】“十五五”开局之年，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网——“六张网”建设正由顶层部署转入全面实施。据国家发展改革委初步估算，今年仅“六张网”及相关重点领域建设的投资规模就超过7万亿元。多家建筑央企相关负责人接受记者采访时表示，“六张网”既是稳投资、扩内需的重要抓手，也正成为建筑央企订单的稳定器和业务结构的转型器。其中，水网、电网、算力网订单增速尤为明显，毛利率普遍高于传统基建板块，第二增长曲线渐显。然而，订单端的暖意尚未同步传导至估值端，如何做实价值创造、做好价值传递，成为建筑央企市值管理的必答题。（中国证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1953311.d.html</link>
+            <guid>5257987</guid>
+            <pubDate>Thu, 03 Dec 2026 23:25:42 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[巴基斯坦联合银行：计划在适用的咨询期内提交全面回应。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2387997.d.html</link>
-            <guid>5254465</guid>
-            <pubDate>Wed, 02 Dec 2026 19:25:34 GMT</pubDate>
+            <title><![CDATA[【中国汽车出海迎来结构重塑】随着海外市场需求持续释放，我国汽车对欧盟出口延续强劲增势。据乘联分会数据，2026年前10个月，我国对欧盟汽车累计出口208万辆，出口规模超越2025年全年总量。对此，乘联分会秘书长崔东树表示，增长动力正在发生结构性变化，此前纯电主导的出口格局逐步转变，插混、普通混动产品出口占比快速抬升，头部车企集群效应凸显，二线品牌紧随其后加速入场。他表示，在销量持续走高的背景下，中国车企的欧盟出海路径，正由规模快速扩张迈向产品结构深度升级的新阶段。（中国证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8729749.d.html</link>
+            <guid>5257986</guid>
+            <pubDate>Thu, 03 Dec 2026 23:25:33 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【Meta接近与谷歌和黑石支持的算力公司达成AI芯片租赁协议】Meta接近与Crux AI达成协议，租用这家由黑石集团和谷歌支持的计算服务公司的人工智能芯片。这笔交易的总价值预计将达数百亿美元。Meta还接近与谷歌云达成另一项算力租赁协议，价值也可能达到数百亿美元。与Crux AI的交易涉及从这家合资企业租用约375兆瓦的算力容量。Meta正在洽谈一项为期五年的租赁协议，租用谷歌的张量处理单元(TPU)。这是一种专为高强度计算设计的芯片。两项交易的条款仍在谈判中，可能发生变化。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2387801.d.html</link>
-            <guid>5254463</guid>
-            <pubDate>Wed, 02 Dec 2026 19:24:59 GMT</pubDate>
+            <title><![CDATA[【新加坡金管局：淡马锡旗下Azalea及大华继显资产在遭遇网络事件后依然安全】新加坡金融管理局（MAS）在一份新闻稿中表示，大华继显（UOB Kay Hian）和Azalea投资管理公司（Azalea Investment Management）已确认，在遭遇网络安全事件后，客户资产安全无虞，迄今未发现任何未经授权的交易，公司运营正常进行。此次事件导致两家公司的系统遭到未经授权的访问，客户个人信息被窃取。两家公司均已采取措施控制事态、保障系统安全，并聘请了取证专家协助调查。新加坡金管局正与这两家公司保持跟进，以查明事件根本原因并加强网络安全措施。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1952999.d.html</link>
+            <guid>5257985</guid>
+            <pubDate>Thu, 03 Dec 2026 23:25:11 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[惠誉撤销新墨西哥天然气公司评级。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9163411.d.html</link>
-            <guid>5254462</guid>
-            <pubDate>Wed, 02 Dec 2026 19:22:08 GMT</pubDate>
+            <title><![CDATA[美国参议员蒂姆·斯科特：需要让泰特和英伟达董事会出席委员会会议。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9967847.d.html</link>
+            <guid>5257984</guid>
+            <pubDate>Thu, 03 Dec 2026 23:23:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Perplexity：10月下旬至11月初，一名攻击者利用由大语言模型驱动的自主智能体针对该公司基础设施发起攻击，以窃取云服务及人工智能服务凭证。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9163274.d.html</link>
-            <guid>5254461</guid>
-            <pubDate>Wed, 02 Dec 2026 19:21:38 GMT</pubDate>
+            <title><![CDATA[国际货币基金组织完成对尼日尔的扩展信贷机制审查；释放3300万美元资金。]]></title>
+            <guid>5257983</guid>
+            <pubDate>Thu, 03 Dec 2026 23:22:36 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Perplexity：攻击者未访问任何内部服务、客户隐私数据或凭证。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2386733.d.html</link>
-            <guid>5254460</guid>
-            <pubDate>Wed, 02 Dec 2026 19:21:31 GMT</pubDate>
+            <title><![CDATA[【IBM首席执行官呼吁立即加强后量子安全防护，称相关技术和专业能力已具备】当地时间12月3日，IBM首席执行官呼吁企业和政府立即启动后量子密码迁移工作，以应对人工智能加速发现新型密码攻击，以及“先窃取、后解密”等安全威胁。IBM表示，公司参与制定了美国国家标准与技术研究院（NIST）四项后量子密码标准中的三项，并已将后量子安全防护集成至IBM z17、LinuxONE 5和Power11等产品，同时提供相关软件和服务，帮助机构识别存在风险的加密技术、评估安全暴露程度并部署抗量子攻击防护。IBM称，公司已于本十年初启动自身迁移工作，并正协助企业和政府加快转型。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1950760.d.html</link>
+            <guid>5257982</guid>
+            <pubDate>Thu, 03 Dec 2026 23:22:13 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Perplexity：拦截了所有攻击尝试，并将探测请求溯源至攻击者服务器，发现另有两家公司正遭受攻击。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2386516.d.html</link>
-            <guid>5254459</guid>
-            <pubDate>Wed, 02 Dec 2026 19:20:59 GMT</pubDate>
+            <title><![CDATA[【我国氢燃料电池汽车实现规模化发展】记者昨天从中国汽车战略与政策研究中心获悉，今年以来，我国氢燃料电池汽车在多层面取得实质性进展，产业走向规模化发展的新阶段。专家表示，今年以来，我国氢燃料电池汽车产业在政策上率先发力，从工业和信息化部等三部门联合启动新一轮氢能综合应用试点，遴选京津冀、大湾区等5个城市群后，到目前，全国已有22个省市将氢能列入2026年重点工作，产业推进的合力明显增强。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1950694.d.html</link>
+            <guid>5257981</guid>
+            <pubDate>Thu, 03 Dec 2026 23:22:09 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Perplexity：已检测并遏制一个自主AI代理探测其系统以获取云服务及AI服务凭证的行为。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9162951.d.html</link>
-            <guid>5254458</guid>
-            <pubDate>Wed, 02 Dec 2026 19:20:51 GMT</pubDate>
+            <title><![CDATA[穆迪：预计耐克强劲的流动性将在其转型期间为业务提供支撑，未来几年债务将大致保持平稳。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9777166.d.html</link>
+            <guid>5257979</guid>
+            <pubDate>Thu, 03 Dec 2026 23:21:23 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【消息人士：以情报部门长官反对由以方单独打击伊朗】当地时间2日晚间，有多名消息人士透露，在以色列看守政府总理内塔尼亚胡据称正密集游说重启对伊朗军事行动之际，以色列情报和特勤局（摩萨德）局长戈夫曼在近期的内部安全讨论中表示，以色列不应在没有美国参与的情况下单独打击伊朗。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9162692.d.html</link>
-            <guid>5254456</guid>
-            <pubDate>Wed, 02 Dec 2026 19:20:01 GMT</pubDate>
+            <title><![CDATA[【如何看待当前投资形势：我国扩大有效投资的潜力很大】投资既是当前的需求、也是未来的供给，是推动经济增长和民生改善的重要支撑。当前形势下，观察投资运行，既要关注数字变化，也要关注结构变化；既要了解内外原因，更要看发展趋势。就投资空间而言，无论从自身情况还是国际比较看，我国扩大有效投资的潜力很大。随着我国迈向高质量发展，投资空间将随着经济社会的发展不断拓展升级。人工智能（AI）等新技术的应用扩散，将带动设备更新、数字化改造、工业软件、研发设计和系统集成等投资，并催生更多关联行业的投资需求，AI与实体经济的双向赋能将进一步凸显；拥有14亿多人口，市场潜力大、韧性强、活力足，中国经济长期向好的支撑条件和基本趋势没有改变。当政策显效、改革破题形成合力，投资的潜力和空间将充分释放，为中国经济高质量发展注入更多动力。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8726338.d.html</link>
+            <guid>5257978</guid>
+            <pubDate>Thu, 03 Dec 2026 23:21:13 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[消息人士称，埃克森美孚在签署谅解备忘录后考察委内瑞拉大型重油项目。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9161655.d.html</link>
-            <guid>5254455</guid>
-            <pubDate>Wed, 02 Dec 2026 19:16:30 GMT</pubDate>
+            <title><![CDATA[穆迪评级将耐克下调至A3；展望仍为负面。]]></title>
+            <guid>5257976</guid>
+            <pubDate>Thu, 03 Dec 2026 23:17:44 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Meta接近与谷歌-黑石合资企业达成租赁AI芯片协议，该交易价值预计达数百亿美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyx0662452.d.html</link>
-            <guid>5254454</guid>
-            <pubDate>Wed, 02 Dec 2026 19:12:59 GMT</pubDate>
+            <title><![CDATA[【鲁比奥告诉北约盟友 俄罗斯无意认真谈判结束乌克兰战争】据媒体援引知情人士透露，美国国务卿马尔科·鲁比奥告诉北约盟国的官员，俄罗斯并无诚意与乌克兰谈判达成和平协议。这位美国最高外交官的私下言论，与总统唐纳德·特朗普及其特使史蒂夫·威特科夫和贾里德·库什纳公开表达的较为乐观的评估相矛盾。威特科夫和库什纳一直在主导美国近期重启的外交努力，试图结束俄罗斯对乌克兰持续进行的战争。知情人士称，鲁比奥本周在布鲁塞尔与北大西洋公约组织盟国举行的会议上暗示，俄罗斯并无诚意寻求和平，这场冲突可能还会持续很长时间。由于未获授权公开讨论此事，知情人士要求匿名。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9963681.d.html</link>
+            <guid>5257975</guid>
+            <pubDate>Thu, 03 Dec 2026 23:16:39 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【美国司法部长称未就潜在的非法芯片销售问题调查英伟达】美国司法部长Todd Blanche表示，英伟达并非司法部任何有关潜在非法芯片销售调查的对象。Blanche在接受采访时表示，司法部正在进行多项调查，但调查对象并非英伟达，该公司是“良好的企业公民”。他说：“英伟达不是调查对象，过去也从来不是。我不是在预测未来。谁知道我们将来会发现什么。”]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyq6586749.d.html</link>
-            <guid>5254453</guid>
-            <pubDate>Wed, 02 Dec 2026 19:11:58 GMT</pubDate>
+            <title><![CDATA[【私募科技投研聚焦“能见度”】近期，创业板指、科创50领衔的科技成长主线反弹势头明显。上海某股票私募基金经理周恒（化名）盯着盘面，把原定“趁反弹回补至九成仓位”的计划，改成了“先补一半，其余等量能确认再说”。尽管近期指数层面出现反弹，但私募整体仓位变化稍显滞后。多家第三方机构监测数据显示，主观股票私募信心回暖，多数管理人认可“左侧分批、右侧加码”的操作框架，但具体配置节奏以及科技内部买什么品种，不同机构的操作并不一致。（中国证券报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1945146.d.html</link>
+            <guid>5257974</guid>
+            <pubDate>Thu, 03 Dec 2026 23:15:42 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Meta接近与谷歌云达成算力容量协议。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyq6585184.d.html</link>
-            <guid>5254452</guid>
-            <pubDate>Wed, 02 Dec 2026 19:05:53 GMT</pubDate>
+            <title><![CDATA[韩国新世界集团投资贝佐斯的AI初创公司PROMETHEUS。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8720912.d.html</link>
+            <guid>5257973</guid>
+            <pubDate>Thu, 03 Dec 2026 23:14:28 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Meta接近与Crux AI达成数十亿美元芯片租赁协议。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyx0660623.d.html</link>
-            <guid>5254450</guid>
-            <pubDate>Wed, 02 Dec 2026 19:05:43 GMT</pubDate>
+            <title><![CDATA[【新秀丽：何咏紫辞去联席公司秘书等职位】新秀丽（01910.HK）公告，何咏紫辞任公司联席公司秘书、授权代表及法律程序文件代理人，自2026年12月3日起生效。辞任后，现任联席公司秘书将继续担任公司唯一公司秘书并获委任为授权代表，施雪玲获委任为法律程序文件代理人。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8720571.d.html</link>
+            <guid>5257972</guid>
+            <pubDate>Thu, 03 Dec 2026 23:13:59 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[由前谷歌AI研究人员创立的Discovery Loop融资12亿美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9157153.d.html</link>
-            <guid>5254448</guid>
-            <pubDate>Wed, 02 Dec 2026 19:03:37 GMT</pubDate>
+            <title><![CDATA[ 韩国SK Planet重启出售11street电商业务的计划。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9772747.d.html</link>
+            <guid>5257970</guid>
+            <pubDate>Thu, 03 Dec 2026 23:13:27 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[杜克能源寻求将布伦瑞克核电站的运营许可证再延长20年。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyx0658948.d.html</link>
-            <guid>5254447</guid>
-            <pubDate>Wed, 02 Dec 2026 19:00:48 GMT</pubDate>
+            <title><![CDATA[【钢壳电池扩产再起 多场景应用提速】钢壳电池赛道正迎来新一轮扩产潮。旗舰手机、折叠屏终端以及AI（人工智能）眼镜等新兴端侧硬件，对电池能量密度、异形空间适配能力与结构强度要求持续提升，直接拉动钢壳电池需求快速扩容；叠加产品在动力电池、储能场景的持续渗透，行业迈入第二轮扩张周期。据行业研究机构测算，2025年全球消费类钢壳锂电池市场规模约4.5亿美元，预计2032年增长至26.1亿美元，年复合增长率达20%。（证券日报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1943438.d.html</link>
+            <guid>5257969</guid>
+            <pubDate>Thu, 03 Dec 2026 23:13:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[中国地震台网正式测定：12月03日02时49分在青海玉树州囊谦县（北纬32.16度，东经96.78度）发生3.1级地震，震源深度10千米。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9154426.d.html</link>
-            <guid>5254445</guid>
-            <pubDate>Wed, 02 Dec 2026 18:56:49 GMT</pubDate>
+            <title><![CDATA[【中美加强低碳电力对话有助全球能源转型】2026冬季中美低碳电力市场发展对话会议昨天在陕西西安举行。会议期间，中美嘉宾围绕数据中心等大型负荷快速并网、风电光伏渗透率提升后现货价格能否支撑长期投资以及跨区域互联的电力市场设计等关键问题分享前沿研究成果与国际实践经验。与会嘉宾也高度认可中国在能源结构优化、产业低碳升级及全球气候治理方面的努力与成效，并表示中美是世界电力生产消费排名前两位的国家，在全球能源转型压力不断加大的背景下，两国开展低碳电力对话也将助力全球碳减排与气候目标的实现。（央视新闻）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8719797.d.html</link>
+            <guid>5257968</guid>
+            <pubDate>Thu, 03 Dec 2026 23:12:56 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[英伟达跌幅收窄至不足2.3%。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2377227.d.html</link>
-            <guid>5254444</guid>
-            <pubDate>Wed, 02 Dec 2026 18:54:47 GMT</pubDate>
+            <title><![CDATA[【Mini LED电视成彩电市场增长主线】今年，Mini LED（次毫米发光二极管）电视的发布密度明显高于往年。奥维云网监测显示，仅上半年国内市场新增Mini LED电视新品就达316款。集邦咨询数据显示，2026年第三季度全球电视品牌出货4794万台，环比增长2.8%，同比下降3.6%，全年预计1.9348亿台、同比下降1.4%。与之形成强烈反差，2026年全球Mini LED电视出货量预计达2878万台，同比大增116%，渗透率接近15%。当前，行业普遍预判，未来两到三年Mini LED渗透率仍将稳步抬升，增长重心也会从单纯的出货扩张，转向画质调校、光晕控制、驱动芯片、人工智能画质优化等精细化比拼。（证券日报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9961813.d.html</link>
+            <guid>5257967</guid>
+            <pubDate>Thu, 03 Dec 2026 23:12:53 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国司法部长：司法部并未就芯片销售问题调查英伟达。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyx0657067.d.html</link>
-            <guid>5254443</guid>
-            <pubDate>Wed, 02 Dec 2026 18:53:11 GMT</pubDate>
+            <title><![CDATA[DOORDASH：WOLF 和 DELIVEROO 品牌未受此次数据泄露事件影响。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1942539.d.html</link>
+            <guid>5257965</guid>
+            <pubDate>Thu, 03 Dec 2026 23:12:02 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【俄就船只在班加西港遭袭召见阿利两国驻俄大使】俄罗斯外交部2日发表声明说，俄方近日召见阿尔巴尼亚驻俄大使和利比亚驻俄大使，就乌克兰方面利用上述两国领土于11月22日袭击在利比亚东部班加西港中转停靠的俄罗斯船只一事，向两国提出强烈抗议。（新华社）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyu9148711.d.html</link>
-            <guid>5254428</guid>
-            <pubDate>Wed, 02 Dec 2026 18:41:51 GMT</pubDate>
+            <title><![CDATA[DOORDASH：数据泄露事件影响了美国、加拿大和澳大利亚的用户。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1942047.d.html</link>
+            <guid>5257963</guid>
+            <pubDate>Thu, 03 Dec 2026 23:11:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【据称内塔尼亚胡再次向埃森科特提议组建联合政府 轮流担任总理】据《以色列时报》援引第12频道报道，以色列看守政府总理内塔尼亚胡周二与正直党主席埃森科特会面时，再次提出组建联合政府的方案，建议双方轮流担任总理，各执政一年，但内塔尼亚胡将首先留任，直至伊朗局势缓和，且联合政府将纳入现任执政联盟中的极端正统派和极右翼政党。埃森科特此前已拒绝类似提议，认为缺乏实质内容。报道还称，内塔尼亚胡在会谈中再次游说埃森科特支持立即打击伊朗，但遭到拒绝。埃森科特认为，内塔尼亚胡试图利用伊朗局势谋取政治利益。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyt2369953.d.html</link>
-            <guid>5254424</guid>
-            <pubDate>Wed, 02 Dec 2026 18:37:23 GMT</pubDate>
+            <title><![CDATA[除了头版内容，今天《人民日报》涉及财经的主要内容还包括：
+1、从“中国经验”到“世界记忆”（人民时评）
+2、算好城市更新的“大账”（微观）
+3、何梁何利基金2026年度颁奖大会举行
+4、2026第九届中国能源产业发展年会在京举行
+5、长城汽车推动全价值链属地扎根 练好科技内功 促进“生态出海”
+6、山东加快推进省级水网建设
+7、江西以金融活水精准滴灌文旅发展 绿水青山换来了真金白银
+8、中餐大市场，连着大民生（经济时评）
+9、法国民众面临供暖成本高企难题
+10、欧洲人工智能想突围，不能只啃规则老本（环球走笔）
+11、泰国出口贸易稳步扩大 截至9月已连续27个月保持增长
+12、美国高校国际学生人数持续下降。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1941514.d.html</link>
+            <guid>5257962</guid>
+            <pubDate>Thu, 03 Dec 2026 23:10:49 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国交通部长达菲要求就L3Harris公司涉及的联邦航空管理局网络问题展开调查。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkausyq6572732.d.html</link>
-            <guid>5254416</guid>
-            <pubDate>Wed, 02 Dec 2026 18:26:02 GMT</pubDate>
+            <title><![CDATA[【年内445只基金提前结募】刚进入12月份，招商瑞吉回报混合型证券投资基金与易方达中证全指通信设备交易型开放式指数证券投资基金就相继公告提前结束募集。至此，万得数据显示，年内提前结束募集的基金已达445只，较去年同期的393只有所增加。募集端的同比变化，既折射出资金风险偏好的修复，也反映出政策引导下公募产品供给结构变化。进一步看，万得数据显示，在年内提前结束募集的基金中，权益类基金达到315只，占比70.79%，较去年同期的67.43%进一步提升，其中132只为被动指数型基金。（证券日报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1941207.d.html</link>
+            <guid>5257960</guid>
+            <pubDate>Thu, 03 Dec 2026 23:10:21 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[  特朗普提名的联邦通信委员会人选遭到共和党参议员蒂利斯搁置。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9264213.d.html</link>
-            <guid>5254397</guid>
-            <pubDate>Wed, 02 Dec 2026 18:06:55 GMT</pubDate>
+            <title><![CDATA[【2027年保险业展望：负债保持稳健，资产波动仍存】行业公开数据显示，2026年前10个月保险业负债端发展整体稳健，不过，受权益市场波动影响，保险业资产端波动较大。2027年，保险业又将呈现怎样的发展趋势？受访人士和研究机构预计，2027年保险业负债端将保持稳健增长，资产端波动特征还会存在，但行业应对波动的主动性和韧性会有所增强，资产负债两端形成更好的共振。从负债端来看，受访人士和研究机构认为，2027年险企在负债端有望进一步降本增效，稳健发展。（证券日报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8717701.d.html</link>
+            <guid>5257959</guid>
+            <pubDate>Thu, 03 Dec 2026 23:10:18 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Meta：Facebook Dating是Facebook应用内的一款免费约会产品，目前已在包括美国在内的50多个国家上线。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsv2485955.d.html</link>
-            <guid>5254394</guid>
-            <pubDate>Wed, 02 Dec 2026 18:03:26 GMT</pubDate>
+            <title><![CDATA[【特斯拉与SpaceX据称加紧合并谈判，目标圣诞节前敲定交易条款】12月4日，据报道，特斯拉与SpaceX正加紧就合并交易条款展开谈判，目标是在圣诞节前达成协议。双方目前正进行激烈磋商。马斯克此前表示，两家公司已成立特别委员会正式评估合并事宜，但他因存在利益冲突而未参与谈判。若交易达成，将整合特斯拉的自动驾驶汽车及机器人技术，以及SpaceX的火箭发射、电信和人工智能业务，成为有史以来规模最大的企业合并交易之一。交易仍需获得股东批准，并面临国家安全及监管审查等障碍。投资者重点关注的议题之一是换股交易的股份兑换比例。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9770798.d.html</link>
+            <guid>5257957</guid>
+            <pubDate>Thu, 03 Dec 2026 23:10:03 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Meta：用户很快将能够与Meta AI约会助手进行语音对话，以分享更多关于自己的信息以及择偶要求。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9262149.d.html</link>
-            <guid>5254393</guid>
-            <pubDate>Wed, 02 Dec 2026 18:02:43 GMT</pubDate>
+            <title><![CDATA[【新基建工程需求旺盛 超大规模智算集群等成投资重点】近期，运营商、互联网企业、算力服务商等协同发力，围绕智算集群、超节点等领域加大投资和创新布局力度。分析认为，智能经济加速发展，带动国内AI训练与推理需求不断释放，叠加政策规划的引导支撑，超大规模智算集群、算电协同等新基建工程需求有望保持高景气。记者日前随工业和信息化部“新型工业化媒体调研行”活动采访时了解到，一线企业正围绕智算集群等重点领域，加快新基建工程投资扩容。（经济参考报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8717110.d.html</link>
+            <guid>5257956</guid>
+            <pubDate>Thu, 03 Dec 2026 23:09:24 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Meta旗下Facebook Dating功能现已支持用户添加Instagram照片，并根据用户在Facebook和Instagram上的活动推荐兴趣标签。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunss6695160.d.html</link>
-            <guid>5254391</guid>
-            <pubDate>Wed, 02 Dec 2026 18:02:02 GMT</pubDate>
+            <title><![CDATA[【互动影游步入快速扩容期 AI赋能与平台激励共塑商业新范式】AI技术加速渗透，以及头部平台激励政策密集出台，正推动国内互动影游产业步入快速扩容期。从早期的单点试水到如今的规模化变现，AI赋能有效降低了多分支网状叙事的边际制作成本，叠加平台资金与流量扶持，互动影游行业的商业模式正在经历深度重构。与此同时，AI在互动影游中的应用尚未像短剧那样成熟，市场在较长一段时间内缺乏“出圈”的爆款作品，相较于AI短剧，互动影游行业整体呈现一定的滞后特征。下一个现象级爆款何时到来、又需要具备哪些条件，成为资本市场关注的焦点。（经济参考报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1940531.d.html</link>
+            <guid>5257955</guid>
+            <pubDate>Thu, 03 Dec 2026 23:09:19 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Facebook Dating新增AI功能并深化与Instagram的联动。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9261089.d.html</link>
-            <guid>5254390</guid>
-            <pubDate>Wed, 02 Dec 2026 18:00:26 GMT</pubDate>
+            <title><![CDATA[【“快速除牌”机制显效 年内38家港股公司被强制除牌】今年以来，港股“劣质股”正加速出清。万得数据显示，截至12月3日，年内已有38家港股公司被强制除牌，超过2025年全年的31家。这一趋势背后，是港交所“快速除牌”机制持续显效。港交所在2018年推出“快速除牌”机制。根据相关规定，主板公司连续停牌18个月、GEM（香港创业板）公司连续停牌12个月即可能被取消上市地位。整体来看，年内除牌对象具有“小市值、主业空心化”的特征。被除牌公司多数市值低于10亿港元，集中在消费、地产、传统制造等领域，缺乏实质经营，存在“养壳”嫌疑。同时，诱发停牌的原因已由“业绩亏损”转向“资产真实性存疑”。（证券日报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9959851.d.html</link>
+            <guid>5257954</guid>
+            <pubDate>Thu, 03 Dec 2026 23:09:15 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[加州总检察长邦塔：诉讼要求对卡尔希寻求禁令救济、民事罚款、追缴违法所得及赔偿。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunss6694107.d.html</link>
-            <guid>5254389</guid>
-            <pubDate>Wed, 02 Dec 2026 17:58:34 GMT</pubDate>
+            <title><![CDATA[【中央气象台发布大雾黄色预警】中央气象台12月4日06时继续发布大雾黄色预警：预计，12月4日早晨至上午，安徽南部、湖北东南部、江西中北部、湖南中部和东北部、重庆中西部、广西中部等地有大雾，其中，江西中部、重庆中西部、广西中部等地的部分地区有浓雾或强浓雾。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9770290.d.html</link>
+            <guid>5257953</guid>
+            <pubDate>Thu, 03 Dec 2026 23:08:55 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[加州总检察长邦塔：对Kalshi提起诉讼，指控其运营非法体育博彩平台。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0769331.d.html</link>
-            <guid>5254388</guid>
-            <pubDate>Wed, 02 Dec 2026 17:57:39 GMT</pubDate>
+            <title><![CDATA[【今年前11个月全国新开国际航空货运航线156条】记者今天从中国物流与采购联合会了解到，我国国际航空货运网络持续拓展。今年前11个月全国共新开国际航空货运航线150多条，航向结构以亚洲、欧洲为主。据中国物流与采购联合会航空物流分会统计，截至11月30日，2026年全国共新开国际航空货运航线156条，每周往返航班量达到381个。航向结构方面，亚洲航线80条，欧洲航线50条，北美洲航线19条，非洲航线5条，南美洲航线2条。货物结构以跨境电商货物、高端制造业货物、高附加值货物、电子产品为主。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8715380.d.html</link>
+            <guid>5257952</guid>
+            <pubDate>Thu, 03 Dec 2026 23:07:02 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[市场消息：美国总统特朗普与黄仁勋正考虑于周五在亚利桑那州共同露面。同台亮相计划尚未敲定。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0768800.d.html</link>
-            <guid>5254387</guid>
-            <pubDate>Wed, 02 Dec 2026 17:56:09 GMT</pubDate>
+            <title><![CDATA[Meta宣布派发每股0.525美元的季度现金股息，将于2026年12月22日支付。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1932398.d.html</link>
+            <guid>5257948</guid>
+            <pubDate>Thu, 03 Dec 2026 23:00:23 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[LME期铜收涨92美元，报12358美元/吨。LME期铝收涨4美元，报2836美元/吨。LME期锌收跌34美元，报3548美元/吨。LME期铅收平，报1868美元/吨。LME期镍收跌161美元，报15898美元/吨。LME期锡收涨1627美元，报42546美元/吨。LME期钴收涨3010美元，报49585美元/吨。]]></title>
-            <guid>5254386</guid>
-            <pubDate>Wed, 02 Dec 2026 17:52:37 GMT</pubDate>
+            <title><![CDATA[【11月车企销量盘点：年末冲量分化加剧，多品牌刷新单月新高】11月，新能源汽车市场延续增长态势，多家车企单月销售规模刷新纪录。乘联分会12月2日发布的初步测算数据显示，11月全国新能源乘用车厂商批发销量预计达到185万辆，同比增长8%、环比增长4%。梳理各品牌已披露数据发现，11月，零跑汽车、小鹏集团分别以111823辆、60041辆的交付量刷新单月纪录，小米汽车连续两个月交付超过5万辆，理想汽车以45250辆的交付量创下年内新高。传统汽车集团旗下新能源品牌同样表现活跃，吉利银河月销量突破16万辆，长安启源、方程豹月销量分别站上6万辆、5万辆。随着全年销量目标进入最后冲刺阶段，各品牌的销售规模与增长节奏进一步分化。（中证报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9953024.d.html</link>
+            <guid>5257946</guid>
+            <pubDate>Thu, 03 Dec 2026 22:58:53 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[据媒体报道，沙特军队使用战斗机、导弹和火炮对也门四个省份的部分地区进行了打击。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0767121.d.html</link>
-            <guid>5254385</guid>
-            <pubDate>Wed, 02 Dec 2026 17:50:46 GMT</pubDate>
+            <title><![CDATA[【研发卡壳，日本“芯片国家队”推迟出货】据《日本经济新闻》12月3日报道，由于“技术难度有所增加”，Rapidus决定调整原定的芯片量产计划。该公司预计于2027财年下半年开始生产2纳米芯片，而高性能产品的量产则推迟至2028财年以后。据悉，Rapidus此前设定的目标是在2027财年下半年实现尖端芯片的量产。但据该公司高管透露，由于“顾客提出了额外要求”，高性能芯片的量产将推迟至2028财年以后，不再按最初的内部计划执行。（环球时报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8705164.d.html</link>
+            <guid>5257944</guid>
+            <pubDate>Thu, 03 Dec 2026 22:53:47 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[据黎巴嫩消息人士透露，以色列军队对黎巴嫩南部地区发动了炮击。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9255112.d.html</link>
-            <guid>5254381</guid>
-            <pubDate>Wed, 02 Dec 2026 17:46:42 GMT</pubDate>
+            <title><![CDATA[市场消息：韩国将月城一号反应堆拆解工期推迟至 2050 年。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8703415.d.html</link>
+            <guid>5257943</guid>
+            <pubDate>Thu, 03 Dec 2026 22:51:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[德国外长：我们不会因受到阻挠而停止对乌克兰的支持。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9254161.d.html</link>
-            <guid>5254380</guid>
-            <pubDate>Wed, 02 Dec 2026 17:44:55 GMT</pubDate>
+            <title><![CDATA[【中证报：莫把“甜点”当“主菜”，理财产品打新收益待观察】傲拓科技日前登陆科创板，首日收涨304.13%。在其网下配售名单中，6家理财公司旗下79只产品合计获配240万元。低利率与资产荒交织下，打新正成为理财产品增厚收益的重要路径。不过，部分打新策略理财产品净值近期出现回撤，“稳赚”滤镜被打破。受访人士认为，受获配份额所限，打新收益对产品整体收益的贡献不多，叠加底仓波动，打新收益未必能够对冲底仓回撤。打新收益只是“甜点”，底仓配置才是“主菜”。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1924525.d.html</link>
+            <guid>5257942</guid>
+            <pubDate>Thu, 03 Dec 2026 22:47:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[苏丹外交部表示，希望阿联酋撤出后能采取切实步骤，结束对苏丹内政的干涉。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunss6689713.d.html</link>
-            <guid>5254379</guid>
-            <pubDate>Wed, 02 Dec 2026 17:44:38 GMT</pubDate>
+            <title><![CDATA[麦格理给予长电科技跑赢大盘的初始评级，目标价100元人民币。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9946161.d.html</link>
+            <guid>5257941</guid>
+            <pubDate>Thu, 03 Dec 2026 22:44:56 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[德国外交部长：基辅大使馆外爆炸造成严重物质损失，包括建筑受损。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0764918.d.html</link>
-            <guid>5254378</guid>
-            <pubDate>Wed, 02 Dec 2026 17:43:55 GMT</pubDate>
+            <title><![CDATA[【一级市场回归理性，资本转向挖掘“非共识红利”】12月2日至3日，第二十六届中国股权投资年度大会在北京举行。在AI与机器人投资狂飙、市场情绪剧烈起伏一年之后，“理性”成为会场内外的高频词汇。与会投资人形成一个共识：一级市场正在告别“怕错过”的集体焦虑，褪去追风口、抢份额的冲动。当资金高度集中于少数明星项目、投资逻辑趋于同质，真正的超额收益正转向那些需要独立判断与深度产业理解才能捕捉的“非共识红利”。（上证报）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9754992.d.html</link>
+            <guid>5257939</guid>
+            <pubDate>Thu, 03 Dec 2026 22:40:30 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[市场消息：北约布鲁塞尔外长会落幕，各方愈发担忧俄乌战火向其他欧洲国家蔓延，同时北约成员国在对俄对策上仍存分歧。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsv2477048.d.html</link>
-            <guid>5254376</guid>
-            <pubDate>Wed, 02 Dec 2026 17:43:33 GMT</pubDate>
+            <title><![CDATA[【特朗普签署里程碑式法案 推动能源项目审批提速】美国总统唐纳德·特朗普周四签署一项全面改革美国基础设施项目审批程序的法案，标志着多年来加快管道、输电线路和发电厂建设的努力取得成果。这部长达500页的法律出台之际，数据中心及其他领域的电力需求激增，推动美国加快扩建电网和开发新电厂。这是特朗普政府取得的一项重大胜利，此前白宫协助促成民主党和共和党达成协议，推动法案在严重分裂的国会获得通过。特朗普称这是“美国历史上最重大的经济立法之一”，并在内政部举行的签署仪式上强调法案获得了两党支持。特朗普表示，该法案将为企业提供确定性，释放“数万亿美元投资”，确保能源供应更加稳定、降低美国家庭的成本，并创造新的就业岗位、提高工人工资。能源价格高企是共和党中期选举失利的原因之一。生活成本高企令选民不堪重负，转而反对特朗普的经济议程。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1915594.d.html</link>
+            <guid>5257935</guid>
+            <pubDate>Thu, 03 Dec 2026 22:31:24 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[苏丹外交部表示，阿联酋退出“苏丹四方”机制将有利于喀土穆与其余成员开展积极互动。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9253353.d.html</link>
-            <guid>5254375</guid>
-            <pubDate>Wed, 02 Dec 2026 17:43:17 GMT</pubDate>
+            <title><![CDATA[DoorDash表示，未泄露信用卡、政府身份证件或密码信息。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1915245.d.html</link>
+            <guid>5257934</guid>
+            <pubDate>Thu, 03 Dec 2026 22:30:53 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【贝莱德提交首批采用创新私募市场架构的ETF申请】贝莱德集团（BlackRock Inc.）已提交三只采用创新结构的新基金申请，此举有望重塑普通投资者参与私募市场的方式。拟议中的“交易所交易区间基金”（ETIF）模式允许投资者在交易日内随时买卖份额，同时赋予基金经理更大的私募资产配置空间。这三只ETIF预计将把20%-50%的资金投向私募投资，旨在提供比传统ETF“比例更高”的私募市场风险敞口。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9252567.d.html</link>
-            <guid>5254370</guid>
-            <pubDate>Wed, 02 Dec 2026 17:41:28 GMT</pubDate>
+            <title><![CDATA[DoorDash表示，此次数据泄露事件中，客户信息遭到访问，其中包括电话号码、电子邮件地址和配送地址。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1915099.d.html</link>
+            <guid>5257933</guid>
+            <pubDate>Thu, 03 Dec 2026 22:30:39 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[  报道称，美国总统的一项认定叙利亚具备接受军事援助资格的决定于今日生效。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0763419.d.html</link>
-            <guid>5254369</guid>
-            <pubDate>Wed, 02 Dec 2026 17:40:13 GMT</pubDate>
+            <title><![CDATA[DoorDash表示，在一起由人工智能辅助的网络攻击中，客户个人数据遭到访问。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhps9939202.d.html</link>
+            <guid>5257932</guid>
+            <pubDate>Thu, 03 Dec 2026 22:28:33 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【报道：英国首相推迟至明年再决定“玫瑰银行”油田】英国首相安迪·伯纳姆将把针对“玫瑰银行”（Rosebank）油田的最终决定推迟至明年作出。英国能源部发言人在一份声明中表示：“关于‘玫瑰银行’油田的任何决定都将通过准司法程序作出，并充分考量所有相关证据，包括环境评估报告以及作为监管程序一部分所收到的公众陈述意见。”这座北海油田已成为气候活动人士抨击的焦点，尤其是在英国政府于今年 10 月批准开发“寒鸦”（Jackdaw）气田之后。由壳牌和挪威国家石油公司（Equinor）组建的合资企业Adura负责运营“玫瑰银行”油田并持有其80%的股份，其余股份则由伊萨卡能源公司（Ithaca Energy）持有。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9251461.d.html</link>
-            <guid>5254366</guid>
-            <pubDate>Wed, 02 Dec 2026 17:39:28 GMT</pubDate>
+            <title><![CDATA[市场消息：日本与韩国领导人计划于1月初在福井举行会晤。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8686437.d.html</link>
+            <guid>5257931</guid>
+            <pubDate>Thu, 03 Dec 2026 22:19:25 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[沙特主导的联军称，其在也门哈杰省摧毁了一处导弹发射平台，该平台被用于周三袭击沙特阿拉伯的吉赞地区。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9246873.d.html</link>
-            <guid>5254358</guid>
-            <pubDate>Wed, 02 Dec 2026 17:31:44 GMT</pubDate>
+            <title><![CDATA[英伟达在股价大跌后向部分员工发放一次性股票奖励。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1909718.d.html</link>
+            <guid>5257930</guid>
+            <pubDate>Thu, 03 Dec 2026 22:19:01 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[据美国地质调查局（USGS）：智利Rise西侧发生5.1级地震。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunss6683111.d.html</link>
-            <guid>5254357</guid>
-            <pubDate>Wed, 02 Dec 2026 17:30:15 GMT</pubDate>
+            <title><![CDATA[【俄外长：网传的英法领导人通话记录“是真实的” 】俄罗斯外交部3日发布消息说，俄外长拉夫罗夫当天在回答媒体提问时表示，俄方有充分理由认为，此前在网络流传的英法领导人通话记录“是真实的”。拉夫罗夫说，这份记录涉及英国首相伯纳姆与法国总统马克龙今年10月16日的通话。据拉夫罗夫转述，马克龙在通话中提出，应让乌克兰冲突至少持续至2029年；伯纳姆也称，乌克兰“在任何情况下”都应战斗到2029年。马克龙还提出，如果举行谈判，应拖延谈判进程，直至欧洲方面能够在谈判中设置条件，伯纳姆对此表示赞同。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1907468.d.html</link>
+            <guid>5257929</guid>
+            <pubDate>Thu, 03 Dec 2026 22:14:14 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[纳斯达克CEO Adena Friedman：我们正转向下周一开始“23/5”的交易模式。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsv2468487.d.html</link>
-            <guid>5254352</guid>
-            <pubDate>Wed, 02 Dec 2026 17:26:51 GMT</pubDate>
+            <title><![CDATA[马斯克：特斯拉可能还会进行几笔收购。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1900285.d.html</link>
+            <guid>5257927</guid>
+            <pubDate>Thu, 03 Dec 2026 22:02:17 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【阿尔巴尼亚再次否认俄舰遭袭与阿有关】当地时间12月2日，阿尔巴尼亚外交部发表声明表示，针对当天再次出现的相关指控，阿尔巴尼亚欧洲事务和外交部重申其于11月23日公开阐明的立场，即阿尔巴尼亚没有参与11月22日在班加西港发生的俄罗斯护卫舰遭袭事件。（央视）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9244627.d.html</link>
-            <guid>5254351</guid>
-            <pubDate>Wed, 02 Dec 2026 17:25:54 GMT</pubDate>
+            <title><![CDATA[美国中东问题特使威特科夫：感谢欧盟、欧洲五国及北约伙伴为结束战争提供的帮助。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9736962.d.html</link>
+            <guid>5257925</guid>
+            <pubDate>Thu, 03 Dec 2026 21:58:20 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[以色列正直党领导人艾森科特表示，如果内塔尼亚胡言行一致、真正重视团结，他本应发表强硬声明，谴责示威活动中出现的危险场面及其中包含的明确煽动暴力行为。但事实并非如此。对他而言，团结只是一个空洞且廉价的概念，是特定时期使用的修辞工具。作为总理，他刻意采取与团结背道而驰的行动。这一事件再次提醒人们一个无法回避的残酷真相：内塔尼亚胡并不想要团结。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunss6680256.d.html</link>
-            <guid>5254346</guid>
-            <pubDate>Wed, 02 Dec 2026 17:21:56 GMT</pubDate>
+            <title><![CDATA[【武契奇所属政党决定不参加塞提前举行的总统选举】据塞尔维亚媒体报道，塞前进党3日在首都贝尔格莱德召开会议，经表决一致决定，不参加定于本月27日举行的总统选举。“我们一致决定，前进党将不参与这场总统选举。”前进党主席米洛什·武切维奇在表决结束后表示。塞前总统武契奇在会上呼吁前进党不参加此次总统选举。塞前议长、前进党总委员会副主席安娜·布尔纳比奇则表示，当前不具备举行总统选举的条件，并称即将举行的选举是一场“闹剧”。（新华社）]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1897591.d.html</link>
+            <guid>5257924</guid>
+            <pubDate>Thu, 03 Dec 2026 21:58:04 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[富时罗素：Airtel Mobile Commerce将加入富时100指数，IG Group Holdings将被剔除。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunss6679953.d.html</link>
-            <guid>5254345</guid>
-            <pubDate>Wed, 02 Dec 2026 17:21:06 GMT</pubDate>
+            <title><![CDATA[美国中东问题特使威特科夫：与欧洲国家安全顾问举行了富有成效的会谈。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9736211.d.html</link>
+            <guid>5257923</guid>
+            <pubDate>Thu, 03 Dec 2026 21:56:59 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[以色列正直党领导人艾森科特：我昨日会见了内塔尼亚胡，他无意组建联合政府。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9241750.d.html</link>
-            <guid>5254343</guid>
-            <pubDate>Wed, 02 Dec 2026 17:19:34 GMT</pubDate>
+            <title><![CDATA[美国司法部：不会充当AI的一般性监管机构。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpq8669724.d.html</link>
+            <guid>5257922</guid>
+            <pubDate>Thu, 03 Dec 2026 21:49:42 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【英国宣布将制裁俄版“星链”研发企业】英国外交部2日发布声明说，将对涉及俄罗斯卫星系统研发及海外军工采购网络的16家实体和一名个人实施制裁，其中包括五家参与研发俄“黎明”卫星系统的企业。声明说，英国是首个制裁俄“黎明”卫星系统主要开发商和运营商的北约国家，该系统被认为是俄罗斯应对美国“星链”卫星通信系统的项目之一，旨在提升俄军通信能力、远程打击和无人机作战能力。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsv2465102.d.html</link>
-            <guid>5254342</guid>
-            <pubDate>Wed, 02 Dec 2026 17:19:13 GMT</pubDate>
+            <title><![CDATA[美国司法部发布企业人工智能合规指引。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1892922.d.html</link>
+            <guid>5257921</guid>
+            <pubDate>Thu, 03 Dec 2026 21:49:07 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[美国最高法院保守派大法官对州级禁止AR-15等半自动“突击”武器的禁令表示质疑。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9241023.d.html</link>
-            <guid>5254341</guid>
-            <pubDate>Wed, 02 Dec 2026 17:17:38 GMT</pubDate>
+            <title><![CDATA[马斯克：本月可能在欧盟获得FSD批准。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9730551.d.html</link>
+            <guid>5257919</guid>
+            <pubDate>Thu, 03 Dec 2026 21:42:21 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[【巴拿马运河或将下调船舶通行量】巴拿马运河管理局当地时间12月2日表示或将于2027年1月至2月期间将每日船舶通行量从34艘减少到32艘。巴拿马运河管理局局长马洛塔表示，该项举措会在2027年1月至2月期间实施，将会向海运公司发出正式通知确认。目前巴拿马运河每日船只通行量为34艘（巴拿马型船闸24艘，新巴拿马型船闸10艘）。巴拿马运河管理局计划在旱季末期（2027年4月或5月）将新巴拿马型船闸的最大吃水深度由50英尺（约15米）减少至44英尺（约13米）。（央视新闻）]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0753703.d.html</link>
-            <guid>5254340</guid>
-            <pubDate>Wed, 02 Dec 2026 17:15:37 GMT</pubDate>
+            <title><![CDATA[  STOXX：Gerresheimer、Adesso、Suss Microtec 纳入 SDAX 指数，EnergieKontor、Medios、Befesa 调出，12 月 21 日生效。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafs8791151.d.html</link>
+            <guid>5257917</guid>
+            <pubDate>Thu, 03 Dec 2026 21:32:13 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[CoreWeave加速推进43亿美元贷款销售，订单总额超80亿美元。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9240160.d.html</link>
-            <guid>5254339</guid>
-            <pubDate>Wed, 02 Dec 2026 17:15:31 GMT</pubDate>
+            <title><![CDATA[加拿大总理卡尼：工业碳定价对汽车行业的影响微乎其微。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafs8788988.d.html</link>
+            <guid>5257916</guid>
+            <pubDate>Thu, 03 Dec 2026 21:28:50 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[法国兴业银行将回购12.5亿欧元股票。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsv2463114.d.html</link>
-            <guid>5254338</guid>
-            <pubDate>Wed, 02 Dec 2026 17:14:29 GMT</pubDate>
+            <title><![CDATA[  纽约证券交易所将启动对 Granite Point Mortgage Trust Inc 的退市程序。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafw9854538.d.html</link>
+            <guid>5257915</guid>
+            <pubDate>Thu, 03 Dec 2026 21:24:56 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[  谷歌：为开发者在 Google AI Studio 以及 Gemini Live API 中新增超 2000 种预设语音。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9239042.d.html</link>
-            <guid>5254337</guid>
-            <pubDate>Wed, 02 Dec 2026 17:13:27 GMT</pubDate>
+            <title><![CDATA[加拿大总理卡尼：在电信交易问题上应听从监管机构的意见。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafs8786180.d.html</link>
+            <guid>5257914</guid>
+            <pubDate>Thu, 03 Dec 2026 21:24:05 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[  谷歌：Gemini 4 Live Translate 正在谷歌翻译和 Google Meet 中逐步上线。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9238521.d.html</link>
-            <guid>5254335</guid>
-            <pubDate>Wed, 02 Dec 2026 17:12:30 GMT</pubDate>
+            <title><![CDATA[加拿大总理卡尼：在达成对美协议方面将不惜花费必要的时间。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafr2006122.d.html</link>
+            <guid>5257913</guid>
+            <pubDate>Thu, 03 Dec 2026 21:18:14 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[  谷歌：推出 Gemini 4 Live 以及 Gemini 4 Live Translate。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunss6676462.d.html</link>
-            <guid>5254333</guid>
-            <pubDate>Wed, 02 Dec 2026 17:11:28 GMT</pubDate>
+            <title><![CDATA[马斯克在股东大会上发表演讲。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafs8781757.d.html</link>
+            <guid>5257911</guid>
+            <pubDate>Thu, 03 Dec 2026 21:16:55 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[星巴克首席财务官表示，公司看到了收购的潜在价值。目前暂无即将达成的交易。]]></title>
-            <link>https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9236740.d.html</link>
-            <guid>5254331</guid>
-            <pubDate>Wed, 02 Dec 2026 17:09:12 GMT</pubDate>
+            <title><![CDATA[3M公司：AWS将迅速部署至3万名员工，亚马逊云科技（AWS）被指定为战略代理式AI提供商及首选云服务商。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafw9851211.d.html</link>
+            <guid>5257909</guid>
+            <pubDate>Thu, 03 Dec 2026 21:16:25 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[特斯拉股东重选埃隆·马斯克和JB·斯特劳贝尔进入董事会。]]></title>
+            <link>https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafr2004361.d.html</link>
+            <guid>5257908</guid>
+            <pubDate>Thu, 03 Dec 2026 21:15:41 GMT</pubDate>
         </item>
     </channel>
 </rss>
